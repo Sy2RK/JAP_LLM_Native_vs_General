@@ -1,0 +1,21 @@
+models_under_test:
+  - id: "model1_llmjp"
+    name: "llm-jp-3.1-1.8b-instruct4"
+    base_url: "http://localhost:8001/v1"
+    api_key_env: "LLMJP_API_KEY"
+    type: "ja_specialized"
+
+  - id: "model2_qwen_small"
+    name: "qwen2.5-1.5b-instruct"
+    base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    api_key_env: "QWEN_SMALL_API_KEY"
+    type: "general"
+
+judge_model:
+  id: "judge_qwen_large"
+  name: "qwen2.5-max"
+  base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  api_key_env: "QWEN_JUDGE_API_KEY"
+
+
+# QWEN API_KEY = sk-ccff7116f52545bda71918a3615198f6

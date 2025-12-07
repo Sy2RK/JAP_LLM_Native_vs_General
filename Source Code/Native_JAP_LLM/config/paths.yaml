@@ -1,0 +1,6 @@
+data:
+  test1_qa: "data/test1_qa.jsonl"
+  test2_generation: "data/test2_gen_specs.jsonl"
+  test3_correction: "data/test3_correction.jsonl"
+
+outputs_root: "outputs"

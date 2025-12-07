@@ -1,0 +1,26 @@
+tests:
+  test1_qa:
+    enabled: true
+    weight: 0.3
+    # test1 目前只产生原始答案，可选后续再加judge
+    use_judge: false
+
+  test2_generation:
+    enabled: true
+    weight: 0.4
+    use_judge: true
+    # 每个维度的默认权重（可以被数据中的 evaluation_weights 覆盖）
+    default_dimension_weights:
+      correctness: 0.6
+      coverage: 0.2
+      difficulty_fit: 0.1
+      language_quality: 0.1
+
+  test3_correction:
+    enabled: true
+    weight: 0.3
+    use_judge: true
+    default_dimension_weights:
+      correction_accuracy: 0.5
+      error_detection: 0.3
+      language_quality: 0.2
