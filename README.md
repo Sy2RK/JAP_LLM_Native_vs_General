@@ -78,4 +78,4 @@ python Source Code/Front_End/interface.py
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the LICENSE file for details.# JAP_LLM_Native_vs_General
