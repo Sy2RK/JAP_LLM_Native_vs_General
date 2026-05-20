@@ -18,4 +18,4 @@ judge_model:
   api_key_env: "QWEN_JUDGE_API_KEY"
 
 
-# QWEN API_KEY = sk-ccff7116f52545bda71918a3615198f6
+# QWEN API_KEY =
